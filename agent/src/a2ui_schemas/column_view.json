@@ -1,0 +1,32 @@
+[
+{
+    "id": "root",
+    "component": "Column",
+    "children": ["title", "count", "tasks"]
+},
+{
+    "id": "title",
+    "component": "Text",
+    "text": { "path": "/title" },
+    "variant": "h3"
+},
+{
+    "id": "count",
+    "component": "Metric",
+    "label": "Nombre de tâches",
+    "value": { "path": "/count" }
+},
+{
+    "id": "tasks",
+    "component": "List",
+    "direction": "vertical",
+    "children": { "componentId": "task-card", "path": "/tasks" }
+},
+{
+    "id": "task-card",
+    "component": "TaskCard",
+    "title": { "path": "title" },
+    "description": { "path": "description" },
+    "status": { "path": "status" }
+}
+]

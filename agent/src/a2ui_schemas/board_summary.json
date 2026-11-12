@@ -1,0 +1,49 @@
+[
+  {
+    "id": "root",
+    "component": "Column",
+    "children": ["title", "metrics", "tasks"]
+  },
+  {
+    "id": "title",
+    "component": "Text",
+    "text": { "path": "/title" },
+    "variant": "h3"
+  },
+  {
+    "id": "metrics",
+    "component": "Row",
+    "children": ["metric-todo", "metric-progress", "metric-done"]
+  },
+  {
+    "id": "metric-todo",
+    "component": "Metric",
+    "label": "À faire",
+    "value": { "path": "/counts/todo" }
+  },
+  {
+    "id": "metric-progress",
+    "component": "Metric",
+    "label": "En cours",
+    "value": { "path": "/counts/in_progress" }
+  },
+  {
+    "id": "metric-done",
+    "component": "Metric",
+    "label": "Terminé",
+    "value": { "path": "/counts/done" }
+  },
+  {
+    "id": "tasks",
+    "component": "List",
+    "direction": "vertical",
+    "children": { "componentId": "task-card", "path": "/tasks" }
+  },
+  {
+    "id": "task-card",
+    "component": "TaskCard",
+    "title": { "path": "title" },
+    "description": { "path": "description" },
+    "status": { "path": "status" }
+  }
+]

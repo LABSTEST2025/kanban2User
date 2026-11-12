@@ -1,0 +1,37 @@
+
+[
+{
+    "id": "root",
+    "component": "Column",
+    "children": ["title", "summary", "bar-done", "bar-progress", "bar-todo"]
+},
+{
+    "id": "title",
+    "component": "Text",
+    "text": "Avancement",
+    "variant": "h3"
+},
+{
+    "id": "summary",
+    "component": "Text",
+    "text": { "path": "/summary" }
+},
+{
+    "id": "bar-done",
+    "component": "ProgressBar",
+    "label": "Terminé",
+    "percent": { "path": "/percent/done" }
+},
+{
+    "id": "bar-progress",
+    "component": "ProgressBar",
+    "label": "En cours",
+    "percent": { "path": "/percent/in_progress" }
+},
+{
+    "id": "bar-todo",
+    "component": "ProgressBar",
+    "label": "À faire",
+    "percent": { "path": "/percent/todo" }
+}
+]
