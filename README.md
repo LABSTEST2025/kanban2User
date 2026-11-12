@@ -117,5 +117,14 @@ clés du catalogue. CopilotKit utilise A2UI v0.9.
 </p>
 
 
+<p align="center">
+  <img src="screenshot/02_kbn.png" alt="Capture d’écran 02 " width="600">
+</p>
+
+
+
+<p align="center">
+  <img src="screenshot/03_kbn.png" alt="Capture d’écran 03 " width="600">
+</p>
 
   
