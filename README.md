@@ -109,3 +109,13 @@ clés du catalogue. CopilotKit utilise A2UI v0.9.
   un nouveau thread.
 - Le message d'hydratation `cz-shortcut-listen="true"` dans la console vient de
   l'extension ColorZilla, pas de l'application.
+
+## Screenshot
+
+<p align="center">
+  <img src="screenshot/01_kbn.png" alt="Capture d’écran 01 " width="600">
+</p>
+
+
+
+  
